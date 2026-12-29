@@ -1,0 +1,26 @@
+{
+  "name": "歴史の扉 ― 偉人たちの試練と世界史クロニクル",
+  "short_name": "歴史の扉",
+  "description": "全1,088問・6時代・6形式を収録した、オフライン対応の世界史クロニクルアプリ。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c1220",
+  "theme_color": "#0c1220",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
